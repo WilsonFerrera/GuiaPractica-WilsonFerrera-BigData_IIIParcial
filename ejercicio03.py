@@ -1,7 +1,6 @@
 import pandas as pd
 
 def aplicar_descuento(total):
-    # Regla ejemplo: >=200 ->10%, >=100 ->5%, else 0
     try:
         t = float(total)
     except:

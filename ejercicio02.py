@@ -9,7 +9,7 @@ def main():
     print("Antes (primeros 5 Productos):")
     print(df["Producto"].head(5).tolist())
 
-    # Normalizar: Cliente -> Title Case, Producto -> Title Case (o MAYUS si prefieres)
+    # Normalizar: Cliente -> Title Case, Producto -> Title Case 
     df["Cliente_antes"] = df["Cliente"]
     df["Producto_antes"] = df["Producto"]
 

@@ -12,14 +12,13 @@ def main():
 
     print("Registros iniciales:", len(df))
 
-    # Mostrar cabeceras para comprobar nombres de columnas (ayuda para detectar KeyError)
+    # Mostrar cabeceras para comprobar nombres de columnas 
     print("\nColumnas detectadas en ventas.csv:", list(df.columns))
 
     # Detectar nulos por columna
     print("\nValores nulos por columna:\n", df.isnull().sum())
 
     # Eliminar filas con nulos en columnas clave
-    # Ajusta los nombres si tu CSV usa otra forma (ej. 'Precio_Unitario')
     columnas_clave = ["Fecha", "Cliente", "Producto", "Cantidad", "PrecioUnitario"]
     # verificar que las columnas existan
     columnas_existentes = [c for c in columnas_clave if c in df.columns]
